@@ -398,7 +398,7 @@ def test_sign_and_timestamp_pass_non_null_callbacks(fake):
     results = []
     cie.sign(
         "in.pdf",
-        "PDF",
+        "pdf",
         "12345678",
         "PAN",
         0,

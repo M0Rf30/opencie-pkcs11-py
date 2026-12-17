@@ -126,7 +126,7 @@ out_file = "document_signed.pdf"
 
 image_data = Path("signature.png").read_bytes()
 
-cie.sign(in_file, "PDF", pin, pan, 0, 0.1, 0.1, 0.4, 0.1, image_data, out_file)
+cie.sign(in_file, "pdf", pin, pan, 0, 0.1, 0.1, 0.4, 0.1, image_data, out_file)
 print(f"Document signed: {out_file}")
 
 # Number of signatures found (0 if none). Raises PKCS11Error on failure.
