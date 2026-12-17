@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.1 - 2026-12-17
+
+### Fixed
+- `sign()` docs and README example: `sig_type` is `"pdf"`, `"xml"` or
+  `"p7m"` (case-sensitive). Any other value, including the previously
+  documented `"PDF"`, produces a p7m envelope.
+
 ## 0.4.0 - 2026-10-20
 
 ### Fixed
