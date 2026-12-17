@@ -309,9 +309,10 @@ def sign(
     progress: ProgressCallback | None = None,
     completed: SignCompletedCallback | None = None,
 ) -> None:
-    """Sign a PDF on behalf of the card identified by pan.
+    """Sign a file on behalf of the card identified by pan.
 
-    sig_type is the signature type string ("PDF", "P7M", ...). page is the
+    sig_type is "pdf" (PAdES), "xml" (XAdES) or "p7m" (CAdES); the library
+    compares it case-sensitively and treats any other value as "p7m". page is the
     0-based page index for the signature widget. x, y, w, h are fractions
     (0.0-1.0) of the page crop box: x/y are the left/bottom position and
     w/h the width/height; w == 0 or h == 0 hides the visible widget.
